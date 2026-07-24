@@ -1,19 +1,19 @@
 <div align="center">
 
-# 🔎 harness-discovery
+🔎 **harness-discovery**
 
-**Find every piece of your AI-agent harness. Everywhere. In one command.**
+# Pack up your harness and take it anywhere <br><sub>(or take inventory of all of it)</sub>
 
-MCP servers, skills, plugins, slash commands, subagents, and instruction files —
-sprawled across a dozen tools and two homes on the same machine —
-inventoried in seconds, with zero secrets read.
+**Every Agent, Every Element (except secrets), one command — harness your agents, harness — *your* harness.**
 
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-FF6A3D)](https://code.claude.com/docs/en/skills)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
 [![Extracted from](https://img.shields.io/badge/extracted%20from-AgentHost-0B0D10)](https://agenthost.space)
 
-*Built by [Steve Kaplan](https://github.com/Stevekaplanai) (SteveKaplan.AI) and **Claude** (Anthropic) ·
-extracted from [AgentHost](https://agenthost.space) — your whole multi-agent workspace, running 24/7 in your own cloud.*
+*To collaborate in a multi-agent environment where persistence and governance rule,
+check out **[agenthost.space](https://agenthost.space)**.*
+
+*Built by [Steve Kaplan](https://github.com/Stevekaplanai) (SteveKaplan.AI) and **Claude** (Anthropic).*
 
 </div>
 
