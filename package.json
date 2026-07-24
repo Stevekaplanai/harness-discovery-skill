@@ -1,0 +1,12 @@
+{
+  "name": "harness-discovery-skill",
+  "version": "1.0.0",
+  "description": "Find every MCP server, skill, plugin, and agent config sprawled across your machine \u2014 one inventory, zero secrets read.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Steve Kaplan (SteveKaplan.AI) and Claude (Anthropic)",
+  "homepage": "https://agenthost.space",
+  "scripts": {
+    "test": "node --test test/discover-harness.test.js"
+  }
+}
